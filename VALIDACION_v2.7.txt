@@ -1,0 +1,13 @@
+Pulso Infinito v2.7 — Calculadora matemática para respuestas exactas
+
+VALIDACIONES REALIZADAS
+- Sintaxis válida en game.js y questions.js.
+- Analizador seguro sin eval ni Function.
+- Constantes aceptadas: pi, π y e.
+- Operaciones aceptadas: +, -, *, /, ^, paréntesis y sqrt().
+- Multiplicación implícita verificada: 2pi y 3π/2.
+- Pruebas: pi, π, 3*pi/2, 3π/2, sqrt(2), e^2, 2pi, (pi+e)/2 y -pi/4.
+- Vista previa LaTeX generada para todas las expresiones anteriores.
+- MathJax SVG local conservado.
+- imsmanifest.xml en la raíz, compatible con SCORM 1.2.
+- El mismo proyecto conserva compatibilidad con GitHub Pages.

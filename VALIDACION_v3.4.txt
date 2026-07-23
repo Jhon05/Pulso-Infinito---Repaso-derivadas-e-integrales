@@ -1,0 +1,24 @@
+PULSO INFINITO v3.4 · VALIDACIÓN REAL DE BLOQUEOS
+Fecha: 2026-07-23
+
+Causa corregida:
+- El control de integridad dependía de state.mode === "exam".
+- Como la interfaz inicia en Entrenamiento, los eventos quedaban sin efecto en esa modalidad.
+- v3.4 activa el sistema en toda misión iniciada, igual que Conquista Integral.
+
+Pruebas automatizadas en Chromium mediante Chrome DevTools Protocol:
+1. Clic derecho -> incidencia 1/5 y compuerta visible.
+2. Contraseña docente válida -> compuerta cerrada y juego reanudado.
+3. Escape -> incidencia 2/5 y compuerta visible.
+4. PrintScreen -> incidencia 3/5 y compuerta visible.
+5. Clic derecho -> incidencia 4/5 y compuerta visible.
+6. Quinta incidencia -> completed=true, disqualified=true, score=0, lockedScore=0.
+7. Cambio de foco -> incidencia 1/5 y compuerta visible en prueba independiente.
+
+Resultados:
+- Contador de incidencias actualizado correctamente.
+- Pantalla roja numerada visible inmediatamente.
+- La compuerta requiere contraseña docente.
+- Reanudación condicionada a pantalla completa.
+- La quinta incidencia anula el intento y fija 0.00.
+- Sintaxis JavaScript validada con node --check.

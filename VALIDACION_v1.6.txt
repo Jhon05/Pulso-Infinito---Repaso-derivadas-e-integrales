@@ -1,0 +1,7 @@
+Pulso Infinito v1.6
+- Se corrigió el bloqueo del bucle requestAnimationFrame causado por mostrar gameScreen antes de crear state.space.
+- startWorld(0) se ejecuta antes de exponer el Canvas.
+- orientation.lock ya no bloquea el arranque.
+- animate usa try/finally para garantizar el siguiente fotograma.
+- drawGame incluye guardia de estado espacial.
+- Canvas fijado al viewport con 100dvh y capas verificadas.

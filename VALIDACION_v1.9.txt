@@ -1,0 +1,16 @@
+Pulso Infinito v1.9 — Validación de combate matemático avanzado
+
+- Banco normal: 100 preguntas (25 por mundo).
+- Astros matemáticos: 16 preguntas avanzadas.
+- Guardianes de mundo: 12 preguntas.
+- Controles de media escuadra: 8 preguntas complejas (2 por mundo).
+- Validaciones del guardián final: 8 preguntas altamente complejas (2 por mundo).
+- Escuadras: 8, 10, 12 o 14 interceptores según el mundo.
+- Control obligatorio al destruir el 50 % de la escuadra.
+- Error en control: reaparecen exactamente los enemigos destruidos.
+- Guardián final: 4 vidas; cada destrucción exige validación matemática.
+- Error final: recuperación de una vida y repetición de la fase.
+- Cuatro validaciones correctas: nivel final completo y nota 5.00.
+- MathJax SVG local activo para enunciados, opciones, pistas y procedimientos.
+- Sintaxis JavaScript validada.
+- Identidades y resultados nuevos verificados simbólicamente con SymPy.

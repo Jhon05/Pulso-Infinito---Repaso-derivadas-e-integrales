@@ -1,0 +1,3 @@
+Versión 2.1
+Astros correctos: bono triple + avance de 3 desafíos.
+Astros incorrectos: sin avance y con penalización.

@@ -1,0 +1,18 @@
+Pulso Infinito v2.4 — Banco avanzado verificado
+
+SEMILLA 2026 CONTEOS {"1":37,"2":45,"3":37,"4":25} TOTAL 144
+SEMILLA 2027 CONTEOS {"1":37,"2":45,"3":37,"4":25} TOTAL 144
+SEMILLA 314159 CONTEOS {"1":37,"2":45,"3":37,"4":25} TOTAL 144
+SEMILLA 271828 CONTEOS {"1":37,"2":45,"3":37,"4":25} TOTAL 144
+MCQ_VERIFICADAS 524
+EXPRESIONES_MATHJAX 5408 UNICAS 2369 ERRORES 0
+LATEX_MALFORMADO 0
+VISUALES_QUE_REVELAN_TANGENTE 0
+IDENTIDADES_SYMPY 253 CORRECTAS 253 FALLIDAS 0
+
+Nuevas familias:
+- 12 preguntas adicionales en Mundo 1: tan, sec, sinh y cosh.
+- 20 preguntas adicionales en Mundo 2: pendiente, recta tangente, derivación implícita y cadena anidada.
+- 12 preguntas adicionales en Mundo 3: integrales logarítmicas del tipo f'(x)/f(x).
+
+Las gráficas de tangencia contienen solamente la curva original y el punto de contacto; no incluyen la recta tangente, la pendiente ni la respuesta correcta.

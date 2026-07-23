@@ -1,0 +1,8 @@
+Pulso Infinito v1.8 — Validación de nota por mundos
+
+- La nota máxima 5.00 se divide entre los mundos seleccionados.
+- Cada mundo no final superado incrementa lockedScore en 5/N.
+- applyScore nunca permite bajar de lockedScore.
+- El último nivel superado fija lockedScore=5 y score=5.
+- La quinta incidencia de integridad mantiene score=0.
+- Sintaxis JavaScript validada con node --check.

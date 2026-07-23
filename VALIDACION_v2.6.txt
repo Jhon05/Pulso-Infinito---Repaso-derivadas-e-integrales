@@ -1,0 +1,8 @@
+Pulso Infinito v2.6 — Integridad tipo Nexo Vectorial + SCORM/GitHub
+
+- Bloqueos en modo Evaluación: salida de pantalla completa/Escape, PrintScreen, clic derecho, cambio de pestaña, minimización, pérdida de foco, copiar/cortar/pegar, impresión, navegación y atajos restringidos.
+- Cada incidencia pausa la partida y muestra bloqueo rojo numerado.
+- Reanudación exclusiva mediante contraseña docente dinámica.
+- Quinta incidencia: nota 0.00, estado SCORM failed, ubicación integrity-disqualified e informe automático.
+- imsmanifest.xml en la raíz y todos los recursos declarados.
+- Proyecto estático sin rutas absolutas: compatible con GitHub Pages.

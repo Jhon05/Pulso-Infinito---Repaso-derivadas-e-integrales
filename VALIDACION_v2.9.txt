@@ -1,0 +1,19 @@
+PULSO INFINITO v2.9 — VALIDACIÓN
+
+- Calculadora matemática visible solo para preguntas numéricas o de entrada escrita.
+- Banda flotante de combate retirada del DOM.
+- Progreso, enemigos, racha y fase integrados al HUD principal.
+- Botones persistentes: pausa, progreso, bitácora, docente, finalizar, ayuda y sonido.
+- Finalización con confirmación explícita, envío SCORM e informe HTML MathJax.
+- Nuevas familias parametrizadas para mundos 1, 2, 3 y 4.
+- Opciones mezcladas y validadas sin repeticiones canónicas.
+
+RESULTADOS AUTOMÁTICOS
+- 500 semillas examinadas.
+- 127496 preguntas generadas en bancos normales y especiales.
+- 117575 preguntas con opciones inspeccionadas.
+- 0 opciones repetidas según normalización canónica.
+- 0 claves fuera de rango.
+- 0 preguntas con menos de cuatro opciones distintas.
+- Distribución de la respuesta correcta entre las posiciones A–F equilibrada.
+- 1800 verificaciones simbólicas independientes con SymPy para las nuevas familias.

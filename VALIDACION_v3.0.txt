@@ -1,0 +1,4 @@
+Pulso Infinito v3.0
+Informe HTML con MathJax SVG prerenderizado e incrustado.
+FormulaLibrary usa String.raw para preservar barras invertidas.
+El informe descargado elimina scripts externos tras renderizar las fórmulas.

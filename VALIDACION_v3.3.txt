@@ -1,0 +1,16 @@
+PULSO INFINITO v3.3 — VALIDACIÓN DE INTEGRIDAD
+
+Referencia funcional: Conquista Integral v12.5.0.
+
+Flujo incorporado:
+- Compuerta de integridad independiente del aviso genérico de pantalla completa.
+- Incidencia numerada de 1 a 5.
+- Ventana de deduplicación de 1400 ms para no contar Escape y fullscreenchange dos veces.
+- Retardo de 320 ms para confirmar pérdida real de foco.
+- Primera incidencia: advertencia.
+- Incidencias 2, 3 y 4: descuento de 0.05.
+- Quinta incidencia: intento anulado, piso eliminado, nota 0.00 y estado SCORM failed.
+- Contraseña docente oculta al estudiante y regreso obligatorio a pantalla completa.
+
+Eventos controlados:
+Escape/salida de pantalla completa, PrintScreen, cambio de pestaña, minimización, pérdida de foco, clic derecho, copiar, cortar, pegar, impresión, navegación y atajos restringidos.

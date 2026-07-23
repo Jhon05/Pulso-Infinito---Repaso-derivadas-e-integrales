@@ -1,0 +1,11 @@
+Pulso Infinito v2.0 — Interfaz compacta y astros guiados
+
+Validaciones realizadas:
+- Tarjeta grande de navegación retirada del HTML.
+- Banda superior compacta con los identificadores requeridos por el motor.
+- Botón de ayuda superior conectado a la ventana Cómo jugar.
+- Brújula visible y adaptable en PC, tableta y celular.
+- Flecha direccional, distancia y descripción de dirección.
+- Astros con colores alternados, nombres, halos, rayos y avisos de proximidad.
+- Sintaxis JavaScript validada con Node.js.
+- imsmanifest.xml analizado correctamente como XML.

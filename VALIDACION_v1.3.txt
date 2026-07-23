@@ -1,0 +1,12 @@
+PULSO INFINITO v1.3 — VALIDACIÓN
+
+- JavaScript game.js: sintaxis válida.
+- JavaScript questions.js: sintaxis válida.
+- 52 plantillas académicas base.
+- 346 expresiones delimitadas de MathJax revisadas: 0 comandos matemáticos sin normalizar.
+- 25 destrucciones correctas requeridas por sector: 100 asteroides matemáticos en cuatro sectores.
+- Asteroides: acierto suma el valor completo; error resta 50 % y no aumenta el progreso.
+- Astros matemáticos: aparición indefinida, hasta dos simultáneos, brújula al más cercano.
+- Astro correcto: bono equivalente a tres asteroides; astro incorrecto: penalización equivalente a un asteroide.
+- Nota limitada a 5.0.
+- imsmanifest.xml en la raíz del paquete.

@@ -1,0 +1,37 @@
+Pulso Infinito v1.7 — validación académica y técnica
+Fecha: 2026-07-23
+
+1. Banco normal
+- 25 preguntas distintas por sector.
+- 4 sectores.
+- Total por misión: 100 preguntas normales.
+- Familias parametrizadas por semilla: coeficientes, exponentes, argumentos y puntos de evaluación.
+
+2. Astros y guardianes
+- 4 familias de preguntas de astro por sector: 16 en total.
+- Aparición de astros ilimitada; el juego reutiliza las familias con orden variable.
+- 3 preguntas de guardián por sector: 12 en total.
+
+3. Auditoría estructural
+- Ejecutada con semillas 1, 7, 2026 y 98765.
+- 0 claves fuera de rango.
+- 0 opciones duplicadas dentro de una pregunta.
+- 0 preguntas numéricas sin respuesta válida.
+- 0 preguntas I–IV sin mapa de veracidad.
+- 0 visualizaciones laterales con fórmulas de respuesta.
+
+4. MathJax SVG
+- 3528 expresiones procesadas con mathjax-full.
+- 0 errores de compilación.
+- Se corrigió el defecto visible dfrac1x mediante cadenas String.raw y fracciones con llaves.
+
+5. Auditoría simbólica independiente
+- SymPy 1.14.0.
+- 34 identidades paramétricas de derivación, antiderivación, sustitución, partes y fracciones parciales verificadas.
+- 3 integrales definidas verificadas: 8, 7/3 y pi.
+- 0 fallos.
+
+6. Integridad del proyecto
+- game.js: sintaxis válida.
+- questions.js: sintaxis válida.
+- imsmanifest.xml en la raíz del paquete SCORM 1.2.

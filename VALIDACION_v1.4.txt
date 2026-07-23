@@ -1,0 +1,7 @@
+Pulso Infinito v1.4
+- Pantalla completa al iniciar y pausa al salir.
+- Adaptación responsive PC/tableta/celular.
+- SCORM 1.2 con nota 0-5 y finalización automática.
+- Cinco incidencias de integridad: anulación y nota 0.00.
+- Contraseña docente: hora actual del dispositivo HHMM.
+- Informe HTML estilo Nexo Vectorial con MathJax SVG.

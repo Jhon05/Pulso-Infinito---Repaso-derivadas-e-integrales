@@ -1,0 +1,2 @@
+Versión 1.2
+Cambios: 100 desafíos normales (25 por sector), MathJax SVG reforzado, Pulso Sigma, brújula astral, astros con cobertura 3.

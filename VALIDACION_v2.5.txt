@@ -1,0 +1,24 @@
+Pulso Infinito v2.5 — Integrales parametrizadas y opciones únicas
+
+VALIDACIÓN DEL BANCO
+- 1000 semillas de misión probadas.
+- 199299 preguntas generadas entre banco normal, astros, guardianes, controles de escuadra y guardián final.
+- 183428 preguntas de selección múltiple o I-IV inspeccionadas.
+- 0 pares de opciones repetidas después de normalizar LaTeX y presentación visible.
+- 0 claves fuera de rango.
+- 0 preguntas con menos de cuatro opciones distintas.
+- 0 comandos LaTeX malformados en el banco.
+- 747 enunciados diferentes del mundo 3 observados entre las semillas probadas.
+- 435 enunciados diferentes del mundo 4 observados entre las semillas probadas.
+
+VALIDACIÓN MATEMÁTICA
+- 253 comprobaciones simbólicas independientes con SymPy.
+- Familias verificadas: potencia, x^n ln(x), ln(ax+b), f'(x)/f(x), sustitución radical, sustituciones definidas, partes con x cos(kx), partes repetidas con x^2 e^(kx) y fracciones parciales parametrizadas.
+- Todas las comprobaciones simbólicas devolvieron identidad cero al derivar la respuesta propuesta o comparar la descomposición.
+
+PRESENTACIÓN
+- Las soluciones exactas racionales se muestran como fracciones LaTeX reducidas, no como decimales periódicos.
+- MathJax SVG conserva fracciones, logaritmos, límites y exponentes en alta calidad.
+
+- En 1000 bancos normales no se detectaron enunciados repetidos dentro de los mundos 3 y 4.
+- El mundo 3 conservó como mínimo 27 preguntas únicas y el mundo 4 como mínimo 42, antes de seleccionar los 25 desafíos de la misión.

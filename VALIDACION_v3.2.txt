@@ -1,0 +1,10 @@
+Pulso Infinito v3.2 · Validación de integridad
+- maxIntegrity = 5.
+- Escape: detección inmediata y deduplicación por cooldown.
+- PrintScreen: detección en keydown y keyup.
+- Cambio de foco/pestaña/minimización: blur + visibilitychange.
+- Clic derecho: contextmenu bloqueado.
+- Cada incidencia pausa y abre modal rojo numerado, sin cierre.
+- Contraseña docente requerida en incidencias 1–4.
+- Reanudación condicionada a pantalla completa.
+- Quinta incidencia: score=0, SCORM failed, informe automático.

@@ -1,0 +1,12 @@
+PULSO INFINITO v1.1 — VALIDACIÓN
+
+- 4 sectores académicos.
+- 8 preguntas normales por sector: 32 en total.
+- 2 astros matemáticos por sector: 8 en total.
+- 3 preguntas de guardianes por sector: 12 en total.
+- 52 preguntas disponibles.
+- 346 expresiones LaTeX de preguntas, opciones, pistas y retroalimentaciones procesadas con el motor MathJax de validación sin errores.
+- JavaScript validado sintácticamente con Node.js.
+- imsmanifest.xml validado como XML.
+- MathJax incluido localmente con salida SVG.
+- imsmanifest.xml ubicado en la raíz del paquete SCORM 1.2.

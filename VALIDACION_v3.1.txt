@@ -1,0 +1,9 @@
+PULSO INFINITO v3.1 · VALIDACIÓN DEL INFORME MATEMÁTICO
+
+- Las fórmulas obligatorias del esquema de calificación y del formulario teórico se renderizan mediante MathJax tex2svgPromise.
+- El informe no se descarga si queda algún bloque obligatorio sin convertir a SVG.
+- El HTML descargado elimina scripts externos y conserva los SVG matemáticos incrustados.
+- Se generó INFORME_MUESTRA_MATHJAX_SVG.html con 5 fórmulas renderizadas.
+- La muestra contiene 5 SVG MathJax y no contiene comandos LaTeX sin renderizar como \\frac, \\text, \\int, \\sum o delimitadores \\[ \\].
+- game.js y questions.js superaron node --check.
+- imsmanifest.xml permanece en la raíz para SCORM 1.2.

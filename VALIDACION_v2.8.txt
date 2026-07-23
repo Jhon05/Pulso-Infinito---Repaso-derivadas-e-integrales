@@ -1,0 +1,13 @@
+PULSO INFINITO v2.8 — VALIDACIÓN
+
+- Sintaxis JavaScript validada con node --check para game.js y questions.js.
+- Calculadora renderizada en preguntas numéricas, selección múltiple, I–IV y verdadero/falso.
+- Banda flotante mission-ribbon retirada mediante CSS.
+- Guardianes simultáneos por mundo: 1, 2, 3 y 4.
+- Guardianes con energía individual y energía agregada en HUD.
+- Banco normal probado en 250 semillas: 44 291 preguntas generadas.
+- Cero opciones repetidas y cero claves fuera de rango.
+- Promedio de preguntas disponibles por mundo: W1 33.2, W2 41.6, W3 47.5, W4 54.8.
+- 210 identidades nuevas de integración verificadas simbólicamente con SymPy.
+- Posición de respuesta correcta mezclada y sin repetición consecutiva dentro de cada grupo de misión.
+- imsmanifest.xml mantiene SCORM 1.2 y recursos en la raíz.

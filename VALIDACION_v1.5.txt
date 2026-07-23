@@ -1,0 +1,5 @@
+Pulso Infinito v1.5
+- Canvas visible dentro del contexto aislado.
+- Bloqueos 1 a 4 requieren contraseña docente HHMM.
+- Bloqueo 5 anula el intento y envía 0.00 por SCORM.
+- Preguntas I-IV con combinaciones correctas diversificadas.
